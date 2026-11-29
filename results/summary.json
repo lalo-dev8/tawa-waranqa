@@ -1,0 +1,1354 @@
+{
+  "generado": "2026-11-29 03:11:51",
+  "seed": 20261129,
+  "decodificador_principal": "positional",
+  "modelo": {
+    "local": [
+      800,
+      580,
+      500
+    ],
+    "estatal": [
+      800,
+      700,
+      500
+    ],
+    "total": 3880,
+    "unidad": 4000,
+    "pesos_T": {
+      "local": 3.0,
+      "state": 2.0,
+      "hierarchy": 1.0,
+      "structure": 1.0,
+      "penalty": -1.0
+    }
+  },
+  "n_quipus": 619,
+  "n_quipus_con_6_grupos": 325,
+  "global_reps": 200,
+  "top_perms": 1000,
+  "max_F_nulo_p95": 4.102639655172413,
+  "mejor_F_observado": 3.0491428571428574,
+  "p_familia_mejor": 0.8855721393034826,
+  "mejor_E_local_observado": 0.056896551724137934,
+  "bandas": {
+    "exacto": {
+      "quipus_observados": 0,
+      "p_familia_algun_quipu": 0.004975124378109453
+    },
+    "1%": {
+      "quipus_observados": 0,
+      "p_familia_algun_quipu": 0.029850746268656716
+    },
+    "5%": {
+      "quipus_observados": 0,
+      "p_familia_algun_quipu": 0.8059701492537313
+    }
+  },
+  "n_elegibles": 22,
+  "top6": [
+    {
+      "KHIPU_ID": 1000539,
+      "n_grupos": 18,
+      "ventana_inicio": 2,
+      "F": 1.9241379310344826,
+      "T": 1.8711076280041796,
+      "L_local": 0.6413793103448275,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.4166666666666667,
+      "P_penalizacion": 0.4696969696969697,
+      "E_local": 0.0896551724137931,
+      "E_estatal": 1.0,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "500-800-580",
+      "orden_es_modelo": false,
+      "gap_score": 0.0,
+      "color_share": 0.8333333333333334,
+      "total_local": 1889.0,
+      "total_estatal": 117.0,
+      "p_orden": 0.0016652789342214821,
+      "p_familia": 1.0,
+      "q_bh": 0.40422885572139305,
+      "n_perm_orden": 1200,
+      "twin_group": 1000539,
+      "elegible": true,
+      "p_valores_propios": 0.004995004995004995,
+      "p_valores_globales": 0.006993006993006993,
+      "OKR_NUM": "KH0466",
+      "PROVENANCE": "Ica",
+      "REGION": "South Coast, Peru",
+      "MUSEUM_NAME": "Ethnologisches Museum, Berlin, Germany",
+      "is_huanuco": false,
+      "is_sierra": false,
+      "n_cords": 194,
+      "n_pendants": 189,
+      "pct_broken": 0.4175257731958763,
+      "pct_valued": 0.5154639175257731,
+      "n_anomalies": 1,
+      "gemelo_de_mejor": false,
+      "rank": 1
+    },
+    {
+      "KHIPU_ID": 1000361,
+      "n_grupos": 17,
+      "ventana_inicio": 11,
+      "F": 2.064,
+      "T": 1.6282201834862384,
+      "L_local": 0.688,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.5,
+      "P_penalizacion": 0.9357798165137615,
+      "E_local": 0.078,
+      "E_estatal": 0.355,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "800-500-580",
+      "orden_es_modelo": false,
+      "gap_score": 0.0,
+      "color_share": 1.0,
+      "total_local": 1903.0,
+      "total_estatal": 2012.0,
+      "p_orden": 0.0033305578684429643,
+      "p_familia": 1.0,
+      "q_bh": 0.40422885572139305,
+      "n_perm_orden": 1200,
+      "twin_group": 1000361,
+      "elegible": true,
+      "p_valores_propios": 0.01098901098901099,
+      "p_valores_globales": 0.000999000999000999,
+      "OKR_NUM": "KH0061",
+      "PROVENANCE": "",
+      "REGION": "",
+      "MUSEUM_NAME": "owner Ana Maria Soldi, Lima, Peru",
+      "is_huanuco": false,
+      "is_sierra": false,
+      "n_cords": 370,
+      "n_pendants": 313,
+      "pct_broken": 0.8243243243243243,
+      "pct_valued": 0.43243243243243246,
+      "n_anomalies": 1,
+      "gemelo_de_mejor": false,
+      "rank": 2
+    },
+    {
+      "KHIPU_ID": 1000333,
+      "n_grupos": 18,
+      "ventana_inicio": 9,
+      "F": 0.6749999999999999,
+      "T": 1.0712585034013604,
+      "L_local": 0.22499999999999998,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.4166666666666667,
+      "P_penalizacion": 0.02040816326530612,
+      "E_local": 0.19375,
+      "E_estatal": 0.79,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "500-580-800",
+      "orden_es_modelo": false,
+      "gap_score": 0.0,
+      "color_share": 0.8333333333333334,
+      "total_local": 1583.0,
+      "total_estatal": 465.0,
+      "p_orden": 0.009991673605328892,
+      "p_familia": 1.0,
+      "q_bh": 0.6494587843463779,
+      "n_perm_orden": 1200,
+      "twin_group": 1000333,
+      "elegible": true,
+      "p_valores_propios": 0.06393606393606394,
+      "p_valores_globales": 0.15184815184815184,
+      "OKR_NUM": "KH0042",
+      "PROVENANCE": "Pachacamac",
+      "REGION": "",
+      "MUSEUM_NAME": "National Museum, Smithsonian, Washington, D.C.",
+      "is_huanuco": false,
+      "is_sierra": false,
+      "n_cords": 179,
+      "n_pendants": 108,
+      "pct_broken": 0.0111731843575419,
+      "pct_valued": 0.7541899441340782,
+      "n_anomalies": 0,
+      "gemelo_de_mejor": false,
+      "rank": 3
+    },
+    {
+      "KHIPU_ID": 1000501,
+      "n_grupos": 22,
+      "ventana_inicio": 12,
+      "F": 2.556,
+      "T": 2.6799837398373985,
+      "L_local": 0.5800000000000001,
+      "S_estatal": 0.40800000000000003,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.4166666666666667,
+      "P_penalizacion": 0.2926829268292683,
+      "E_local": 0.105,
+      "E_estatal": 0.148,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "580-500-800",
+      "orden_es_modelo": false,
+      "gap_score": 0.0,
+      "color_share": 0.8333333333333334,
+      "total_local": 1826.0,
+      "total_estatal": 1919.0,
+      "p_orden": 0.03746877601998335,
+      "p_familia": 1.0,
+      "q_bh": 1.0,
+      "n_perm_orden": 1200,
+      "twin_group": 1000501,
+      "elegible": true,
+      "p_valores_propios": 0.06293706293706294,
+      "p_valores_globales": 0.001998001998001998,
+      "OKR_NUM": "KH0428",
+      "PROVENANCE": "Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)",
+      "REGION": "Central Coast, Peru",
+      "MUSEUM_NAME": "Musee Quai Branly, Paris, France",
+      "is_huanuco": false,
+      "is_sierra": false,
+      "n_cords": 417,
+      "n_pendants": 395,
+      "pct_broken": 0.17266187050359713,
+      "pct_valued": 0.8609112709832134,
+      "n_anomalies": 2,
+      "gemelo_de_mejor": false,
+      "rank": 4
+    },
+    {
+      "KHIPU_ID": 1000564,
+      "n_grupos": 10,
+      "ventana_inicio": 0,
+      "F": 0.8880000000000001,
+      "T": 1.3471836734693878,
+      "L_local": 0.29600000000000004,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.5,
+      "P_penalizacion": 0.04081632653061224,
+      "E_local": 0.176,
+      "E_estatal": 0.6985714285714286,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "800-500-580",
+      "orden_es_modelo": false,
+      "gap_score": 0.0,
+      "color_share": 1.0,
+      "total_local": 1593.0,
+      "total_estatal": 729.0,
+      "p_orden": 0.0507910074937552,
+      "p_familia": 1.0,
+      "q_bh": 1.0,
+      "n_perm_orden": 1200,
+      "twin_group": 1000564,
+      "elegible": true,
+      "p_valores_propios": 0.16783216783216784,
+      "p_valores_globales": 0.04095904095904096,
+      "OKR_NUM": "KH0058",
+      "PROVENANCE": "unknown",
+      "REGION": "",
+      "MUSEUM_NAME": "Museo Nacional de Arqueología, Antropología e Historia de Perú",
+      "is_huanuco": false,
+      "is_sierra": false,
+      "n_cords": 183,
+      "n_pendants": 81,
+      "pct_broken": 0.07650273224043716,
+      "pct_valued": 0.9398907103825137,
+      "n_anomalies": 2,
+      "gemelo_de_mejor": false,
+      "rank": 5
+    },
+    {
+      "KHIPU_ID": 1000115,
+      "n_grupos": 20,
+      "ventana_inicio": 5,
+      "F": 0.8250000000000001,
+      "T": 1.3250000000000002,
+      "L_local": 0.275,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.5,
+      "P_penalizacion": 0.0,
+      "E_local": 0.18125,
+      "E_estatal": 0.456,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "500-580-800",
+      "orden_es_modelo": false,
+      "gap_score": 0.0,
+      "color_share": 1.0,
+      "total_local": 1611.0,
+      "total_estatal": 1107.0,
+      "p_orden": 0.0507910074937552,
+      "p_familia": 1.0,
+      "q_bh": 1.0,
+      "n_perm_orden": 1200,
+      "twin_group": 1000115,
+      "elegible": true,
+      "p_valores_propios": 0.10989010989010989,
+      "p_valores_globales": 0.16583416583416583,
+      "OKR_NUM": "KH0156",
+      "PROVENANCE": "Nazca",
+      "REGION": "",
+      "MUSEUM_NAME": "Museum für Völkerkunde, Berlin",
+      "is_huanuco": false,
+      "is_sierra": false,
+      "n_cords": 190,
+      "n_pendants": 180,
+      "pct_broken": 0.08947368421052632,
+      "pct_valued": 0.9789473684210527,
+      "n_anomalies": 0,
+      "gemelo_de_mejor": false,
+      "rank": 6
+    }
+  ],
+  "top6_detalle": {
+    "1000539": {
+      "KHIPU_ID": 1000539,
+      "n_grupos": 18,
+      "ventana_inicio": 2,
+      "F": 1.9241379310344826,
+      "T": 1.8711076280041796,
+      "L_local": 0.6413793103448275,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.4166666666666667,
+      "P_penalizacion": 0.4696969696969697,
+      "E_local": 0.0896551724137931,
+      "E_estatal": 1.0,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "500-800-580",
+      "orden_es_modelo": false,
+      "bloques_local": [
+        {
+          "bloque": 1,
+          "grupos": [
+            2
+          ],
+          "suma": 469.0,
+          "objetivo": 500.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            3,
+            4,
+            5
+          ],
+          "suma": 788.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            6,
+            7
+          ],
+          "suma": 632.0,
+          "objetivo": 580.0
+        }
+      ],
+      "bloques_estatal": [
+        {
+          "bloque": 1,
+          "grupos": [
+            8
+          ],
+          "suma": 117.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            9
+          ],
+          "suma": 0.0,
+          "objetivo": 700.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            10
+          ],
+          "suma": 0.0,
+          "objetivo": 500.0
+        }
+      ],
+      "sumas_ventana": [
+        469.0,
+        264.0,
+        262.0,
+        262.0,
+        330.0,
+        302.0
+      ],
+      "grupos_cota_inferior": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "gap_score": 0.0,
+      "color_share": 0.8333333333333334,
+      "jerarquia_hits": [],
+      "total_local": 1889.0,
+      "total_estatal": 117.0
+    },
+    "1000361": {
+      "KHIPU_ID": 1000361,
+      "n_grupos": 17,
+      "ventana_inicio": 11,
+      "F": 2.064,
+      "T": 1.6282201834862384,
+      "L_local": 0.688,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.5,
+      "P_penalizacion": 0.9357798165137615,
+      "E_local": 0.078,
+      "E_estatal": 0.355,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "800-500-580",
+      "orden_es_modelo": false,
+      "bloques_local": [
+        {
+          "bloque": 1,
+          "grupos": [
+            11,
+            12,
+            13
+          ],
+          "suma": 860.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            14
+          ],
+          "suma": 461.0,
+          "objetivo": 500.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            15,
+            16
+          ],
+          "suma": 582.0,
+          "objetivo": 580.0
+        }
+      ],
+      "bloques_estatal": [
+        {
+          "bloque": 1,
+          "grupos": [
+            6,
+            7
+          ],
+          "suma": 573.0,
+          "objetivo": 700.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            8
+          ],
+          "suma": 1084.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            9,
+            10
+          ],
+          "suma": 355.0,
+          "objetivo": 500.0
+        }
+      ],
+      "sumas_ventana": [
+        679.0,
+        50.0,
+        131.0,
+        461.0,
+        221.0,
+        361.0
+      ],
+      "grupos_cota_inferior": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "gap_score": 0.0,
+      "color_share": 1.0,
+      "jerarquia_hits": [],
+      "total_local": 1903.0,
+      "total_estatal": 2012.0
+    },
+    "1000333": {
+      "KHIPU_ID": 1000333,
+      "n_grupos": 18,
+      "ventana_inicio": 9,
+      "F": 0.6749999999999999,
+      "T": 1.0712585034013604,
+      "L_local": 0.22499999999999998,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.4166666666666667,
+      "P_penalizacion": 0.02040816326530612,
+      "E_local": 0.19375,
+      "E_estatal": 0.79,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "500-580-800",
+      "orden_es_modelo": false,
+      "bloques_local": [
+        {
+          "bloque": 1,
+          "grupos": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "suma": 424.0,
+          "objetivo": 500.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            13
+          ],
+          "suma": 514.0,
+          "objetivo": 580.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            14
+          ],
+          "suma": 645.0,
+          "objetivo": 800.0
+        }
+      ],
+      "bloques_estatal": [
+        {
+          "bloque": 1,
+          "grupos": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "suma": 186.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            7
+          ],
+          "suma": 147.0,
+          "objetivo": 700.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            8
+          ],
+          "suma": 132.0,
+          "objetivo": 500.0
+        }
+      ],
+      "sumas_ventana": [
+        33.0,
+        270.0,
+        81.0,
+        40.0,
+        514.0,
+        645.0
+      ],
+      "grupos_cota_inferior": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "gap_score": 0.0,
+      "color_share": 0.8333333333333334,
+      "jerarquia_hits": [],
+      "total_local": 1583.0,
+      "total_estatal": 465.0
+    },
+    "1000501": {
+      "KHIPU_ID": 1000501,
+      "n_grupos": 22,
+      "ventana_inicio": 12,
+      "F": 2.556,
+      "T": 2.6799837398373985,
+      "L_local": 0.5800000000000001,
+      "S_estatal": 0.40800000000000003,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.4166666666666667,
+      "P_penalizacion": 0.2926829268292683,
+      "E_local": 0.105,
+      "E_estatal": 0.148,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "580-500-800",
+      "orden_es_modelo": false,
+      "bloques_local": [
+        {
+          "bloque": 1,
+          "grupos": [
+            12,
+            13,
+            14
+          ],
+          "suma": 577.0,
+          "objetivo": 580.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            15
+          ],
+          "suma": 533.0,
+          "objetivo": 500.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            16,
+            17
+          ],
+          "suma": 716.0,
+          "objetivo": 800.0
+        }
+      ],
+      "bloques_estatal": [
+        {
+          "bloque": 1,
+          "grupos": [
+            18
+          ],
+          "suma": 711.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            19,
+            20
+          ],
+          "suma": 634.0,
+          "objetivo": 700.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            21
+          ],
+          "suma": 574.0,
+          "objetivo": 500.0
+        }
+      ],
+      "sumas_ventana": [
+        80.0,
+        111.0,
+        386.0,
+        533.0,
+        356.0,
+        360.0
+      ],
+      "grupos_cota_inferior": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "gap_score": 0.0,
+      "color_share": 0.8333333333333334,
+      "jerarquia_hits": [],
+      "total_local": 1826.0,
+      "total_estatal": 1919.0
+    },
+    "1000564": {
+      "KHIPU_ID": 1000564,
+      "n_grupos": 10,
+      "ventana_inicio": 0,
+      "F": 0.8880000000000001,
+      "T": 1.3471836734693878,
+      "L_local": 0.29600000000000004,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.5,
+      "P_penalizacion": 0.04081632653061224,
+      "E_local": 0.176,
+      "E_estatal": 0.6985714285714286,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "800-500-580",
+      "orden_es_modelo": false,
+      "bloques_local": [
+        {
+          "bloque": 1,
+          "grupos": [
+            0,
+            1
+          ],
+          "suma": 670.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            2,
+            3
+          ],
+          "suma": 412.0,
+          "objetivo": 500.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            4,
+            5
+          ],
+          "suma": 511.0,
+          "objetivo": 580.0
+        }
+      ],
+      "bloques_estatal": [
+        {
+          "bloque": 1,
+          "grupos": [
+            6,
+            7
+          ],
+          "suma": 344.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            8
+          ],
+          "suma": 211.0,
+          "objetivo": 700.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            9
+          ],
+          "suma": 174.0,
+          "objetivo": 500.0
+        }
+      ],
+      "sumas_ventana": [
+        445.0,
+        225.0,
+        244.0,
+        168.0,
+        239.0,
+        272.0
+      ],
+      "grupos_cota_inferior": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "gap_score": 0.0,
+      "color_share": 1.0,
+      "jerarquia_hits": [],
+      "total_local": 1593.0,
+      "total_estatal": 729.0
+    },
+    "1000115": {
+      "KHIPU_ID": 1000115,
+      "n_grupos": 20,
+      "ventana_inicio": 5,
+      "F": 0.8250000000000001,
+      "T": 1.3250000000000002,
+      "L_local": 0.275,
+      "S_estatal": 0.0,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.5,
+      "P_penalizacion": 0.0,
+      "E_local": 0.18125,
+      "E_estatal": 0.456,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "500-580-800",
+      "orden_es_modelo": false,
+      "bloques_local": [
+        {
+          "bloque": 1,
+          "grupos": [
+            5,
+            6
+          ],
+          "suma": 435.0,
+          "objetivo": 500.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            7,
+            8
+          ],
+          "suma": 521.0,
+          "objetivo": 580.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            9,
+            10
+          ],
+          "suma": 655.0,
+          "objetivo": 800.0
+        }
+      ],
+      "bloques_estatal": [
+        {
+          "bloque": 1,
+          "grupos": [
+            0,
+            1
+          ],
+          "suma": 383.0,
+          "objetivo": 700.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            2,
+            3
+          ],
+          "suma": 452.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            4
+          ],
+          "suma": 272.0,
+          "objetivo": 500.0
+        }
+      ],
+      "sumas_ventana": [
+        256.0,
+        179.0,
+        217.0,
+        304.0,
+        299.0,
+        356.0
+      ],
+      "grupos_cota_inferior": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "gap_score": 0.0,
+      "color_share": 1.0,
+      "jerarquia_hits": [],
+      "total_local": 1611.0,
+      "total_estatal": 1107.0
+    },
+    "1000201": {
+      "KHIPU_ID": 1000201,
+      "n_grupos": 14,
+      "ventana_inicio": 7,
+      "F": 1.936,
+      "T": 2.3859999999999997,
+      "L_local": 0.0,
+      "S_estatal": 0.968,
+      "H_jerarquia": 0.0,
+      "G_estructura": 0.5833333333333333,
+      "P_penalizacion": 0.13333333333333333,
+      "E_local": 23.045,
+      "E_estatal": 0.008,
+      "banda_local": "fuera_de_banda",
+      "orden_local": "580-800-500",
+      "orden_es_modelo": false,
+      "bloques_local": [
+        {
+          "bloque": 1,
+          "grupos": [
+            7,
+            8
+          ],
+          "suma": 848.0,
+          "objetivo": 580.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            9
+          ],
+          "suma": 19236.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            10,
+            11,
+            12
+          ],
+          "suma": 661.0,
+          "objetivo": 500.0
+        }
+      ],
+      "bloques_estatal": [
+        {
+          "bloque": 1,
+          "grupos": [
+            2
+          ],
+          "suma": 795.0,
+          "objetivo": 800.0
+        },
+        {
+          "bloque": 2,
+          "grupos": [
+            3
+          ],
+          "suma": 496.0,
+          "objetivo": 500.0
+        },
+        {
+          "bloque": 3,
+          "grupos": [
+            4,
+            5,
+            6
+          ],
+          "suma": 703.0,
+          "objetivo": 700.0
+        }
+      ],
+      "sumas_ventana": [
+        31.0,
+        817.0,
+        19236.0,
+        85.0,
+        430.0,
+        146.0
+      ],
+      "grupos_cota_inferior": [
+        true,
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "gap_score": 0.5,
+      "color_share": 0.6666666666666666,
+      "jerarquia_hits": [],
+      "total_local": 20745.0,
+      "total_estatal": 1994.0
+    }
+  },
+  "sexto_razon": "Empata en p-valor con el quinto (0.0508) y queda fuera por el desempate con T (1.325 frente a 1.347).",
+  "mencion_estatal": {
+    "KHIPU_ID": 1000201,
+    "n_grupos": 14,
+    "ventana_inicio": 7,
+    "F": 1.936,
+    "T": 2.3859999999999997,
+    "L_local": 0.0,
+    "S_estatal": 0.968,
+    "H_jerarquia": 0.0,
+    "G_estructura": 0.5833333333333333,
+    "P_penalizacion": 0.13333333333333333,
+    "E_local": 23.045,
+    "E_estatal": 0.008,
+    "banda_local": "fuera_de_banda",
+    "orden_local": "580-800-500",
+    "orden_es_modelo": false,
+    "gap_score": 0.5,
+    "color_share": 0.6666666666666666,
+    "total_local": 20745.0,
+    "total_estatal": 1994.0,
+    "p_orden": 0.004163197335553705,
+    "p_familia": 1.0,
+    "q_bh": 0.40422885572139305,
+    "n_perm_orden": 1200,
+    "twin_group": 1000201,
+    "elegible": false,
+    "p_valores_propios": 0.002997002997002997,
+    "p_valores_globales": 0.016983016983016984,
+    "OKR_NUM": "KH0031",
+    "PROVENANCE": "Aankoop",
+    "REGION": "",
+    "MUSEUM_NAME": "Museum Voor Land-en Volkenkunde, Rotterdam, Holland",
+    "is_huanuco": false,
+    "is_sierra": false,
+    "n_cords": 143,
+    "n_pendants": 87,
+    "pct_broken": 0.07692307692307693,
+    "pct_valued": 0.8531468531468531,
+    "n_anomalies": 2
+  },
+  "control_positivo": [
+    {
+      "fuente": "real",
+      "variante": "exacto",
+      "detectado_local": 1.0,
+      "detectado_global": 1.0
+    },
+    {
+      "fuente": "real",
+      "variante": "faltante",
+      "detectado_local": 1.0,
+      "detectado_global": 1.0
+    },
+    {
+      "fuente": "real",
+      "variante": "rota",
+      "detectado_local": 1.0,
+      "detectado_global": 1.0
+    },
+    {
+      "fuente": "sintetico",
+      "variante": "exacto",
+      "detectado_local": 1.0,
+      "detectado_global": 1.0
+    },
+    {
+      "fuente": "sintetico",
+      "variante": "faltante",
+      "detectado_local": 1.0,
+      "detectado_global": 1.0
+    },
+    {
+      "fuente": "sintetico",
+      "variante": "rota",
+      "detectado_local": 1.0,
+      "detectado_global": 1.0
+    }
+  ],
+  "control_negativo": {
+    "totales_quipus_1880": {
+      "KH0164": {
+        "naive": 189960.0,
+        "corrected": 9816.0,
+        "positional": 9816.0
+      },
+      "KH0492": {
+        "naive": 338789.0,
+        "corrected": 50375.0,
+        "positional": 54605.0
+      },
+      "KH0504": {
+        "naive": 363839.0,
+        "corrected": 56822.0,
+        "positional": 56822.0
+      }
+    },
+    "ventanas_6_grupos_suma_1880": {
+      "ingenuo": [],
+      "principal": [
+        {
+          "KHIPU_ID": 1000089,
+          "ventana_inicio": 4,
+          "sumas": [
+            484.0,
+            7.0,
+            895.0,
+            5.0,
+            0.0,
+            489.0
+          ],
+          "OKR_NUM": "KH0147"
+        }
+      ],
+      "esperado_por_azar_principal": 0.32,
+      "esperado_por_azar_ingenuo": 0.74
+    },
+    "top_ingenuo": [
+      {
+        "KHIPU_ID": 1000140,
+        "OKR_NUM": "KH0183",
+        "F": 2.04,
+        "p_orden": 0.01996007984031936,
+        "p_familia": 1.0
+      },
+      {
+        "KHIPU_ID": 1000053,
+        "OKR_NUM": "KH0123",
+        "F": 1.9999999999999998,
+        "p_orden": 0.08782435129740519,
+        "p_familia": 1.0
+      },
+      {
+        "KHIPU_ID": 1000147,
+        "OKR_NUM": "KH0192",
+        "F": 1.875,
+        "p_orden": 0.001996007984031936,
+        "p_familia": 1.0
+      },
+      {
+        "KHIPU_ID": 1000380,
+        "OKR_NUM": "KH0267",
+        "F": 1.83,
+        "p_orden": 0.08782435129740519,
+        "p_familia": 1.0
+      },
+      {
+        "KHIPU_ID": 1000396,
+        "OKR_NUM": "KH0228",
+        "F": 1.41,
+        "p_orden": 0.11177644710578842,
+        "p_familia": 1.0
+      }
+    ]
+  },
+  "decodificadores": [
+    {
+      "decodificador": "naive",
+      "relaciones_suma": 44,
+      "colgante=suma_subsidiarias": 4,
+      "cuerda=suma_resto_del_grupo": 13,
+      "suma_grupo=cuerda_vecina_o_superior": 27,
+      "cuerdas_con_valor": 36825,
+      "pct_multiplos_de_10": 89.5,
+      "anomalias_tipo_unidad_fuera": 0
+    },
+    {
+      "decodificador": "corrected",
+      "relaciones_suma": 186,
+      "colgante=suma_subsidiarias": 27,
+      "cuerda=suma_resto_del_grupo": 61,
+      "suma_grupo=cuerda_vecina_o_superior": 98,
+      "cuerdas_con_valor": 36825,
+      "pct_multiplos_de_10": 32.4,
+      "anomalias_tipo_unidad_fuera": 3036
+    },
+    {
+      "decodificador": "positional",
+      "relaciones_suma": 191,
+      "colgante=suma_subsidiarias": 28,
+      "cuerda=suma_resto_del_grupo": 66,
+      "suma_grupo=cuerda_vecina_o_superior": 97,
+      "cuerdas_con_valor": 36825,
+      "pct_multiplos_de_10": 32.4,
+      "anomalias_tipo_unidad_fuera": 3036
+    }
+  ],
+  "gemelos": [
+    {
+      "KHIPU_A": 1000262,
+      "KHIPU_B": 1000263,
+      "jaccard_ngrams": 0.231,
+      "ngrams_compartidos": 9,
+      "A": "KH0305",
+      "B": "KH0301"
+    },
+    {
+      "KHIPU_A": 1000082,
+      "KHIPU_B": 1000558,
+      "jaccard_ngrams": 0.733,
+      "ngrams_compartidos": 11,
+      "A": "KH0140",
+      "B": "KH0483"
+    },
+    {
+      "KHIPU_A": 1000147,
+      "KHIPU_B": 1000543,
+      "jaccard_ngrams": 0.151,
+      "ngrams_compartidos": 22,
+      "A": "KH0192",
+      "B": "KH0470"
+    },
+    {
+      "KHIPU_A": 1000260,
+      "KHIPU_B": 1000261,
+      "jaccard_ngrams": 0.455,
+      "ngrams_compartidos": 5,
+      "A": "KH0304",
+      "B": "KH0303"
+    },
+    {
+      "KHIPU_A": 1000344,
+      "KHIPU_B": 1000588,
+      "jaccard_ngrams": 0.108,
+      "ngrams_compartidos": 20,
+      "A": "KH0097",
+      "B": "KH0586"
+    }
+  ],
+  "procedencia": {
+    "huanuco": [],
+    "sierra": [
+      {
+        "OKR_NUM": "KH0255",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0244",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0256",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0254",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0246",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0241",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0243",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0247",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0249",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0248",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0251",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0250",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0238",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0252",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0245",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0239",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0253",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0257",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0237",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0240",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0242",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0258",
+        "PROVENANCE": "Leymebamba",
+        "REGION": "Chachapoyas"
+      },
+      {
+        "OKR_NUM": "KH0070",
+        "PROVENANCE": "",
+        "REGION": ""
+      },
+      {
+        "OKR_NUM": "KH0271",
+        "PROVENANCE": "Huari",
+        "REGION": ""
+      },
+      {
+        "OKR_NUM": "KH0378",
+        "PROVENANCE": "Cuzco",
+        "REGION": ""
+      }
+    ]
+  },
+  "cuerdas_valor_exacto_modelo": [
+    {
+      "value": 500.0,
+      "tipo": "colgante",
+      "n": 2
+    },
+    {
+      "value": 580.0,
+      "tipo": "colgante",
+      "n": 2
+    },
+    {
+      "value": 580.0,
+      "tipo": "subsidiaria",
+      "n": 2
+    },
+    {
+      "value": 700.0,
+      "tipo": "subsidiaria",
+      "n": 1
+    },
+    {
+      "value": 800.0,
+      "tipo": "subsidiaria",
+      "n": 1
+    }
+  ],
+  "segundos": 95.9
+}
