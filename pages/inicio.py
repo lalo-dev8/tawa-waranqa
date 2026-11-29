@@ -8,7 +8,7 @@ det = s["top6_detalle"][str(top["KHIPU_ID"])]
 pc = s["control_positivo"]
 pc_rate = sum(r["detectado_global"] for r in pc) / len(pc) if pc else 0
 
-st.title("Tawa Waranqa")
+st.title("Cuatro mil, contados en cuerdas")
 st.markdown(
     "**Tawa waranqa** significa *cuatro mil* en el quechua de Cusco: la unidad de 4,000 unidades domésticas "
     "con la que los inkas contaban a los chupaychu de Huánuco (visita de 1549). En el quechua de Huánuco, cuatro se "
