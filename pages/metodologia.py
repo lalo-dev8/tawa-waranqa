@@ -70,4 +70,4 @@ st.markdown(
     "- La detección de gemelos usa secuencias de valores y puede no ver copias con valores muy distintos.\n"
     "- No pudimos reproducir exactamente el falso positivo del 1,880 del análisis anterior porque no conservamos ese código."
 )
-st.caption("Uso de IA declarado en DECLARACION_IA.md. Código bajo licencia MIT.")
+st.caption("Código bajo licencia MIT.")
