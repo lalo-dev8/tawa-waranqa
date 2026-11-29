@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap');
+
+:root {
+  --tw-arena: #faf5ec;
+  --tw-arena-2: #f0e6d6;
+  --tw-borde: #e2d5c0;
+  --tw-terracota: #9a4a2a;
+  --tw-ocre: #c08a4a;
+  --tw-oliva: #6b7a5a;
+  --tw-marron: #5b4632;
+  --tw-tinta: #2b2118;
+  --tw-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+}
+
+/* barra nativa de Streamlit: transparente para que mande el header propio */
+header[data-testid="stHeader"] { background: transparent; }
+
+.block-container { padding-top: 2.2rem; padding-bottom: 4rem; max-width: 1240px; }
+
+/* header de la app */
+.tw-header { margin: 0 0 1.8rem 0; }
+.tw-header .tw-brand {
+  font-family: var(--tw-serif); font-weight: 700; font-size: 1.45rem; line-height: 1.1;
+  color: var(--tw-tinta); letter-spacing: -0.01em; margin: 0;
+}
+.tw-header .tw-sub { color: var(--tw-marron); font-size: 1rem; margin-top: 0.35rem; }
+.tw-header .tw-weave {
+  height: 7px; margin-top: 1rem; border-radius: 2px;
+  background: repeating-linear-gradient(90deg,
+    var(--tw-terracota) 0 28px, var(--tw-ocre) 28px 42px, var(--tw-marron) 42px 56px,
+    var(--tw-arena-2) 56px 64px, var(--tw-oliva) 64px 86px, var(--tw-arena-2) 86px 94px);
+  opacity: 0.85;
+}
+
+/* tipografia de titulos */
+h1, h2, h3, h4 { font-family: var(--tw-serif) !important; color: var(--tw-tinta); letter-spacing: -0.01em; }
+h1 { font-weight: 700 !important; font-size: 2.25rem !important; line-height: 1.15 !important; }
+h2, h3 { font-weight: 600 !important; }
+
+/* aire entre secciones */
+[data-testid="stMain"] h2 { margin-top: 2.4rem; padding-top: 0.6rem; border-top: 1px solid var(--tw-borde); }
+[data-testid="stMain"] h3 { margin-top: 1.4rem; }
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"] { margin-bottom: 1.2rem; }
+
+/* metricas como tarjetas */
+[data-testid="stMetric"] {
+  background: #fffdf8; border: 1px solid var(--tw-borde); border-radius: 10px;
+  padding: 0.8rem 1rem; height: 100%;
+}
+[data-testid="stMetricLabel"] { color: var(--tw-marron); }
+[data-testid="stMetricValue"] { font-family: var(--tw-serif); color: var(--tw-tinta); }
+[data-testid="stMetricDelta"] svg { display: none; }
+[data-testid="stMetricDelta"] { background: var(--tw-arena-2) !important; color: var(--tw-marron) !important; }
+
+/* alertas mas sobrias; la informativa en tonos de la paleta */
+[data-testid="stAlert"] { border-radius: 10px; }
+[data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) > div {
+  background: #f6e7da; border-left: 4px solid var(--tw-terracota);
+}
+[data-testid="stAlertContentInfo"], [data-testid="stAlertContentInfo"] * { color: var(--tw-tinta) !important; }
+
+/* tablas y graficos con borde suave */
+[data-testid="stDataFrame"], [data-testid="stPlotlyChart"] {
+  border: 1px solid var(--tw-borde); border-radius: 10px; padding: 0.25rem; background: #fffdf8;
+}
+
+/* sidebar */
+[data-testid="stSidebar"] { border-right: 1px solid var(--tw-borde); }
+/* logo de la barra lateral a todo el ancho, con el subtitulo como texto legible debajo */
+img[data-testid="stSidebarLogo"] {
+  height: auto !important; max-height: none !important;
+  width: 215px !important; max-width: 215px !important;
+}
+[data-testid="stSidebarHeader"] {
+  height: auto !important; min-height: 0 !important; max-height: none !important;
+  flex-wrap: wrap; align-items: flex-start !important; align-content: flex-start !important;
+  row-gap: 0.3rem; padding-top: 1.4rem !important; padding-bottom: 0.4rem !important;
+  position: relative;
+}
+/* el boton de cerrar la barra no ocupa fila propia: flota arriba a la derecha */
+[data-testid="stSidebarCollapseButton"] { position: absolute !important; top: 0.4rem; right: 0.4rem; }
+[data-testid="stSidebarHeader"]::after {
+  content: "Hackatón Global del Quipu 2026"; flex-basis: 100%;
+  font-size: 0.8rem; color: var(--tw-marron); letter-spacing: 0.02em;
+}
+[data-testid="stSidebarNav"] { padding-top: 0.6rem; }
+[data-testid="stSidebarNavLink"] { border-radius: 8px; margin: 2px 6px; padding-left: 0.7rem; }
+[data-testid="stSidebarNavLink"]:hover { background: var(--tw-arena-2); }
+[data-testid="stSidebarNavLink"][aria-current="page"] {
+  background: #fffdf8; box-shadow: inset 3px 0 0 var(--tw-terracota);
+}
+[data-testid="stSidebarNavLink"][aria-current="page"] span { font-weight: 600; color: var(--tw-tinta); }
+.tw-side-note { color: var(--tw-marron); font-size: 0.82rem; line-height: 1.45; margin-top: 0.6rem; }
